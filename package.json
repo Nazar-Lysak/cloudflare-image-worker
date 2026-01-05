@@ -1,0 +1,16 @@
+{
+  "name": "my-hono-app",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev & sleep 2 && open -a 'Google Chrome' http://localhost:8787",
+    "dev:simple": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "hono": "^4.11.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.4.0"
+  }
+}
